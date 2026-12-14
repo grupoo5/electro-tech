@@ -90,7 +90,7 @@
     ],
     [
       7,
-      "Smartphone Nuvo X5",
+      "Iphone X",
       "Telemóveis",
       "Smartphones",
       185000,
@@ -101,7 +101,7 @@
     ],
     [
       8,
-      "Smartphone Zeta Lite",
+      "Xiaomi Redmi",
       "Telemóveis",
       "Smartphones",
       98000,
@@ -112,7 +112,7 @@
     ],
     [
       9,
-      "Smartphone Orion 12 Pro",
+      "Xiaomi 18 Pro Max",
       "Telemóveis",
       "Smartphones",
       520000,
@@ -123,7 +123,7 @@
     ],
     [
       10,
-      "Smartphone Kali Note",
+      "Samsung S25",
       "Telemóveis",
       "Smartphones",
       230000,
