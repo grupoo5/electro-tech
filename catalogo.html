@@ -15,11 +15,7 @@
   </head>
   <body>
     <!-- Ícones reutilizáveis -->
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="oculto-visualmente"
-      aria-hidden="true"
-    >
+    <svg xmlns="http://www.w3.org/2000/svg" class="oculto-visualmente" aria-hidden="true">
       <symbol id="icone-logotipo" viewBox="0 0 32 32">
         <rect width="32" height="32" rx="8" fill="#218088" />
         <path
@@ -29,9 +25,7 @@
           stroke-width="2.5"
         />
       </symbol>
-      <symbol id="icone-menu" viewBox="0 0 24 24">
-        <path d="M4 7h16M4 12h16M4 17h16" />
-      </symbol>
+      <symbol id="icone-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
       <symbol id="icone-pesquisa" viewBox="0 0 24 24">
         <circle cx="11" cy="11" r="7" />
         <path d="M20 20l-4-4" />
@@ -41,18 +35,14 @@
         <circle cx="9" cy="20" r="1.4" />
         <circle cx="17" cy="20" r="1.4" />
       </symbol>
-      <symbol id="icone-fechar" viewBox="0 0 24 24">
-        <path d="M6 6l12 12M18 6L6 18" />
-      </symbol>
+      <symbol id="icone-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></symbol>
       <symbol id="icone-utilizador" viewBox="0 0 24 24">
         <circle cx="12" cy="8" r="4" />
         <path d="M4 21c1-5 15-5 16 0" />
       </symbol>
     </svg>
 
-    <a class="ligacao-saltar" href="#conteudo-principal"
-      >Saltar para o conteúdo</a
-    >
+    <a class="ligacao-saltar" href="#conteudo-principal">Saltar para o conteúdo</a>
 
     <!-- Cabeçalho e navegação -->
     <header class="cabecalho">
@@ -69,21 +59,13 @@
         </button>
 
         <a class="logotipo" href="index.html">
-          <svg class="imagem-logotipo" aria-hidden="true">
-            <use href="#icone-logotipo" />
-          </svg>
+          <svg class="imagem-logotipo" aria-hidden="true"><use href="#icone-logotipo" /></svg>
           <span class="nome-loja">ElectroTech</span>
         </a>
 
-        <nav
-          id="menu-navegacao"
-          class="menu-navegacao"
-          aria-label="Navegação principal"
-        >
+        <nav id="menu-navegacao" class="menu-navegacao" aria-label="Navegação principal">
           <a class="ligacao-menu" href="index.html">Início</a>
-          <a class="ligacao-menu" href="catalogo.html" aria-current="page"
-            >Catálogo</a
-          >
+          <a class="ligacao-menu" href="catalogo.html" aria-current="page">Catálogo</a>
           <a class="ligacao-menu" href="computadores.html">Computadores</a>
           <a class="ligacao-menu" href="telemoveis.html">Telemóveis</a>
           <a class="ligacao-menu" href="acessorios.html">Acessórios</a>
@@ -107,9 +89,7 @@
             autocomplete="off"
           />
           <button type="submit" class="botao-pesquisa" aria-label="Pesquisar">
-            <svg class="icone" aria-hidden="true">
-              <use href="#icone-pesquisa" />
-            </svg>
+            <svg class="icone" aria-hidden="true"><use href="#icone-pesquisa" /></svg>
           </button>
         </form>
 
@@ -120,9 +100,7 @@
           aria-haspopup="dialog"
           aria-label="Perfil do utilizador"
         >
-          <svg class="icone" aria-hidden="true">
-            <use href="#icone-utilizador" />
-          </svg>
+          <svg class="icone" aria-hidden="true"><use href="#icone-utilizador" /></svg>
         </button>
 
         <button
@@ -131,9 +109,7 @@
           class="botao-icone botao-carrinho"
           aria-haspopup="dialog"
         >
-          <svg class="icone" aria-hidden="true">
-            <use href="#icone-carrinho" />
-          </svg>
+          <svg class="icone" aria-hidden="true"><use href="#icone-carrinho" /></svg>
           <span class="oculto-visualmente">Abrir carrinho, artigos:</span>
           <span id="contador-carrinho" class="contador-carrinho">0</span>
         </button>
@@ -164,9 +140,7 @@
               <optgroup label="Computadores">
                 <option value="cat:Computadores">Computadores (todos)</option>
                 <option value="tipo:Portáteis">Portáteis</option>
-                <option value="tipo:Computadores de secretária">
-                  Computadores de secretária
-                </option>
+                <option value="tipo:Computadores de secretária">Computadores de secretária</option>
                 <option value="tipo:Monitores">Monitores</option>
               </optgroup>
               <optgroup label="Telemóveis">
@@ -180,9 +154,7 @@
                 <option value="tipo:Ratos">Ratos</option>
                 <option value="tipo:Carregadores">Carregadores</option>
                 <option value="tipo:Cabos">Cabos</option>
-                <option value="tipo:Colunas Bluetooth">
-                  Colunas Bluetooth
-                </option>
+                <option value="tipo:Colunas Bluetooth">Colunas Bluetooth</option>
               </optgroup>
             </select>
           </div>
@@ -210,26 +182,20 @@
               placeholder="Sem limite"
             />
           </div>
-          <button type="reset" class="botao botao-contorno">
-            Limpar filtros
-          </button>
+          <button type="reset" class="botao botao-contorno">Limpar filtros</button>
         </form>
 
         <!-- Resultados -->
         <p id="erro-filtros" class="erro-filtros" role="alert" hidden>
           O preço mínimo não pode ser superior ao preço máximo.
         </p>
-        <p
-          id="contagem-resultados"
-          class="contagem-resultados"
-          aria-live="polite"
-        ></p>
+        <p id="contagem-resultados" class="contagem-resultados" aria-live="polite"></p>
         <div id="lista-produtos" class="lista-produtos lista-catalogo">
           <article class="cartao-produto" data-id="1">
             <img
               class="imagem-produto"
-              src="img-potatil/portatil1.jpg"
-              alt="Ilustração de Portátil Aurora 14"
+              src="imagens/produtos/portatil-aurora-14.png"
+              alt="Portátil Aurora 14"
               loading="lazy"
               width="400"
               height="300"
@@ -269,8 +235,8 @@
           <article class="cartao-produto" data-id="2">
             <img
               class="imagem-produto"
-              src="img-potatil/portatilP.jpg"
-              alt="Ilustração de Portátil Vértice Pro 15"
+              src="imagens/produtos/portatil-vertice-pro-15.png"
+              alt="Portátil Vértice Pro 15"
               loading="lazy"
               width="400"
               height="300"
@@ -279,9 +245,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Computadores · Portáteis</p>
               <h3 class="nome-produto">Portátil Vértice Pro 15</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">720&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">720&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 4 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -306,21 +270,17 @@
           <article class="cartao-produto" data-id="3">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/c.mesa.jpg"
-              alt="Ilustração de Torre Kuma Office"
+              src="imagens/produtos/torre-kuma-office.png"
+              alt="Torre Kuma Office"
               loading="lazy"
               width="400"
               height="300"
             />
 
             <div class="informacao-produto">
-              <p class="categoria-produto">
-                Computadores · Computadores de secretária
-              </p>
+              <p class="categoria-produto">Computadores · Computadores de secretária</p>
               <h3 class="nome-produto">Torre Kuma Office</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">390&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">390&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 6 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -345,17 +305,15 @@
           <article class="cartao-produto" data-id="4">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/c.mesa2.jpg"
-              alt="Ilustração de Torre Kuma Gamer"
+              src="imagens/produtos/torre-kuma-gamer.png"
+              alt="Torre Kuma Gamer"
               loading="lazy"
               width="400"
               height="300"
             />
             <span class="etiqueta-promocao">Promoção -7%</span>
             <div class="informacao-produto">
-              <p class="categoria-produto">
-                Computadores · Computadores de secretária
-              </p>
+              <p class="categoria-produto">Computadores · Computadores de secretária</p>
               <h3 class="nome-produto">Torre Kuma Gamer</h3>
               <p class="bloco-preco">
                 <span class="preco-produto">815&nbsp;000&nbsp;Kz</span>
@@ -388,8 +346,8 @@
           <article class="cartao-produto" data-id="5">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/monitor.jpg"
-              alt="Ilustração de Monitor Lumina 24"
+              src="imagens/produtos/monitor-lumina-24.png"
+              alt="Monitor Lumina 24"
               loading="lazy"
               width="400"
               height="300"
@@ -429,8 +387,8 @@
           <article class="cartao-produto" data-id="6">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/monitor2.jpg"
-              alt="Ilustração de Monitor Lumina 27 QHD"
+              src="imagens/produtos/monitor-lumina-27-qhd.png"
+              alt="Monitor Lumina 27 QHD"
               loading="lazy"
               width="400"
               height="300"
@@ -439,9 +397,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Computadores · Monitores</p>
               <h3 class="nome-produto">Monitor Lumina 27 QHD</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">245&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">245&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock sem-stock">Esgotado</p>
               <div class="accoes-produto">
                 <button
@@ -466,8 +422,8 @@
           <article class="cartao-produto" data-id="7">
             <img
               class="imagem-produto"
-              src="img-telefones/iphone x.jpg"
-              alt="Ilustração de Iphone X"
+              src="imagens/produtos/smartphone-iphone-x.png"
+              alt="Smartphone iPhone X"
               loading="lazy"
               width="400"
               height="300"
@@ -475,7 +431,7 @@
             <span class="etiqueta-promocao">Promoção -11%</span>
             <div class="informacao-produto">
               <p class="categoria-produto">Telemóveis · Smartphones</p>
-              <h3 class="nome-produto">Iphone X</h3>
+              <h3 class="nome-produto">Smartphone iPhone X</h3>
               <p class="bloco-preco">
                 <span class="preco-produto">165&nbsp;000&nbsp;Kz</span>
                 <s class="preco-anterior">
@@ -489,7 +445,7 @@
                   type="button"
                   class="botao botao-contorno"
                   data-detalhes="7"
-                  aria-label="Ver detalhes de Iphone X"
+                  aria-label="Ver detalhes de Smartphone iPhone X"
                 >
                   Ver detalhes
                 </button>
@@ -497,7 +453,7 @@
                   type="button"
                   class="botao botao-principal botao-adicionar"
                   data-adicionar="7"
-                  aria-label="Adicionar ao carrinho: Iphone X"
+                  aria-label="Adicionar ao carrinho: Smartphone iPhone X"
                 >
                   Adicionar ao carrinho
                 </button>
@@ -507,8 +463,8 @@
           <article class="cartao-produto" data-id="8">
             <img
               class="imagem-produto"
-              src="img-telefones/xiaomi_redmi.png"
-              alt="Ilustração de Xiaomi Redmi"
+              src="imagens/produtos/smartphone-xiaomi-redmi.png"
+              alt="Smartphone Xiaomi Redmi"
               loading="lazy"
               width="400"
               height="300"
@@ -516,17 +472,15 @@
 
             <div class="informacao-produto">
               <p class="categoria-produto">Telemóveis · Smartphones</p>
-              <h3 class="nome-produto">Xiaomi Redmi</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">98&nbsp;000&nbsp;Kz</span>
-              </p>
+              <h3 class="nome-produto">Smartphone Xiaomi Redmi</h3>
+              <p class="bloco-preco"><span class="preco-produto">98&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 20 unidades</p>
               <div class="accoes-produto">
                 <button
                   type="button"
                   class="botao botao-contorno"
                   data-detalhes="8"
-                  aria-label="Ver detalhes de Xiaomi Redmi"
+                  aria-label="Ver detalhes de Smartphone Xiaomi Redmi"
                 >
                   Ver detalhes
                 </button>
@@ -534,7 +488,7 @@
                   type="button"
                   class="botao botao-principal botao-adicionar"
                   data-adicionar="8"
-                  aria-label="Adicionar ao carrinho: Xiaomi Redmi"
+                  aria-label="Adicionar ao carrinho: Smartphone Xiaomi Redmi"
                 >
                   Adicionar ao carrinho
                 </button>
@@ -544,8 +498,8 @@
           <article class="cartao-produto" data-id="9">
             <img
               class="imagem-produto"
-              src="img-telefones/xiaomi_18proMax.png"
-              alt="Ilustração de Xiaomi 18 Pro Max"
+              src="imagens/produtos/smartphone-xiaomi-18-pro-max.png"
+              alt="Smartphone Xiaomi 18 Pro Max"
               loading="lazy"
               width="400"
               height="300"
@@ -553,17 +507,15 @@
 
             <div class="informacao-produto">
               <p class="categoria-produto">Telemóveis · Smartphones</p>
-              <h3 class="nome-produto">Xiaomi 18 Pro Max</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">520&nbsp;000&nbsp;Kz</span>
-              </p>
+              <h3 class="nome-produto">Smartphone Xiaomi 18 Pro Max</h3>
+              <p class="bloco-preco"><span class="preco-produto">520&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 5 unidades</p>
               <div class="accoes-produto">
                 <button
                   type="button"
                   class="botao botao-contorno"
                   data-detalhes="9"
-                  aria-label="Ver detalhes de Xiaomi 18 Pro Max"
+                  aria-label="Ver detalhes de Smartphone Xiaomi 18 Pro Max"
                 >
                   Ver detalhes
                 </button>
@@ -581,8 +533,8 @@
           <article class="cartao-produto" data-id="10">
             <img
               class="imagem-produto"
-              src="img-telefones/samsung_S25.png"
-              alt="Ilustração de Samsung S25"
+              src="imagens/produtos/smartphone-samsung-galaxy-s25.png"
+              alt="Smartphone Samsung Galaxy S25"
               loading="lazy"
               width="400"
               height="300"
@@ -590,7 +542,7 @@
             <span class="etiqueta-promocao">Promoção -9%</span>
             <div class="informacao-produto">
               <p class="categoria-produto">Telemóveis · Smartphones</p>
-              <h3 class="nome-produto">Samsung S25</h3>
+              <h3 class="nome-produto">Smartphone Samsung Galaxy S25</h3>
               <p class="bloco-preco">
                 <span class="preco-produto">209&nbsp;000&nbsp;Kz</span>
                 <s class="preco-anterior">
@@ -604,7 +556,7 @@
                   type="button"
                   class="botao botao-contorno"
                   data-detalhes="10"
-                  aria-label="Ver detalhes de Samsung S25"
+                  aria-label="Ver detalhes de Smartphone Samsung Galaxy S25"
                 >
                   Ver detalhes
                 </button>
@@ -612,7 +564,7 @@
                   type="button"
                   class="botao botao-principal botao-adicionar"
                   data-adicionar="10"
-                  aria-label="Adicionar ao carrinho: Samsung S25"
+                  aria-label="Adicionar ao carrinho: Smartphone Samsung Galaxy S25"
                 >
                   Adicionar ao carrinho
                 </button>
@@ -622,8 +574,8 @@
           <article class="cartao-produto" data-id="11">
             <img
               class="imagem-produto"
-              src="img-acessorios/auricular.jpg"
-              alt="Ilustração de Auscultadores Eco ANC"
+              src="imagens/produtos/auscultadores-eco-anc.png"
+              alt="Auscultadores Eco ANC"
               loading="lazy"
               width="400"
               height="300"
@@ -663,8 +615,8 @@
           <article class="cartao-produto" data-id="12">
             <img
               class="imagem-produto"
-              src="img-acessorios/teclado.jpg"
-              alt="Ilustração de Teclado Mecânico Tecla K7"
+              src="imagens/produtos/teclado-mecanico-tecla-k7.png"
+              alt="Teclado Mecânico Tecla K7"
               loading="lazy"
               width="400"
               height="300"
@@ -673,9 +625,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Acessórios · Teclados</p>
               <h3 class="nome-produto">Teclado Mecânico Tecla K7</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">45&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">45&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 10 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -700,8 +650,8 @@
           <article class="cartao-produto" data-id="13">
             <img
               class="imagem-produto"
-              src="img-acessorios/mouse.jpeg"
-              alt="Ilustração de Rato Sem Fios Deslize M2"
+              src="imagens/produtos/rato-sem-fios-deslize-m2.png"
+              alt="Rato Sem Fios Deslize M2"
               loading="lazy"
               width="400"
               height="300"
@@ -741,8 +691,8 @@
           <article class="cartao-produto" data-id="14">
             <img
               class="imagem-produto"
-              src="img-acessorios/carregador.jpeg"
-              alt="Ilustração de Carregador Rápido Volt 65 W"
+              src="imagens/produtos/carregador-rapido-volt-65-w.png"
+              alt="Carregador Rápido Volt 65 W"
               loading="lazy"
               width="400"
               height="300"
@@ -751,9 +701,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Acessórios · Carregadores</p>
               <h3 class="nome-produto">Carregador Rápido Volt 65 W</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">22&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">22&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 25 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -778,8 +726,8 @@
           <article class="cartao-produto" data-id="15">
             <img
               class="imagem-produto"
-              src="img-acessorios/cabousb.jpg"
-              alt="Ilustração de Cabo USB-C Trançado 2 m"
+              src="imagens/produtos/cabo-usb-c-trancado-2-m.png"
+              alt="Cabo USB-C Trançado 2 m"
               loading="lazy"
               width="400"
               height="300"
@@ -788,9 +736,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Acessórios · Cabos</p>
               <h3 class="nome-produto">Cabo USB-C Trançado 2 m</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">5&nbsp;500&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">5&nbsp;500&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 50 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -815,8 +761,8 @@
           <article class="cartao-produto" data-id="16">
             <img
               class="imagem-produto"
-              src="img-acessorios/hdmi.jpg"
-              alt="Ilustração de Cabo HDMI 2.1 1,5 m"
+              src="imagens/produtos/cabo-hdmi-2-1-1-5-m.png"
+              alt="Cabo HDMI 2.1 1,5 m"
               loading="lazy"
               width="400"
               height="300"
@@ -856,8 +802,8 @@
           <article class="cartao-produto" data-id="17">
             <img
               class="imagem-produto"
-              src="img-acessorios/coluna-ondamin.jpg"
-              alt="Ilustração de Coluna Bluetooth Onda Mini"
+              src="imagens/produtos/coluna-bluetooth-onda-mini.png"
+              alt="Coluna Bluetooth Onda Mini"
               loading="lazy"
               width="400"
               height="300"
@@ -897,9 +843,7 @@
         </div>
         <p id="mensagem-sem-resultados" class="mensagem-vazia" hidden>
           Nenhum produto encontrado. Experimente outro nome ou limpe os filtros.
-          <a href="catalogo.html" id="ligacao-todo-catalogo" hidden
-            >Procurar em todo o catálogo</a
-          >
+          <a href="catalogo.html" id="ligacao-todo-catalogo" hidden>Procurar em todo o catálogo</a>
         </p>
       </section>
     </main>
@@ -909,9 +853,7 @@
       <div class="contentor grelha-rodape">
         <div>
           <p class="logotipo logotipo-rodape">
-            <svg class="imagem-logotipo" aria-hidden="true">
-              <use href="#icone-logotipo" />
-            </svg>
+            <svg class="imagem-logotipo" aria-hidden="true"><use href="#icone-logotipo" /></svg>
             <span class="nome-loja">ElectroTech</span>
           </p>
           <p>Loja de demonstração de dispositivos electrónicos.</p>
@@ -939,20 +881,14 @@
         <div>
           <h2 class="titulo-rodape">Redes sociais</h2>
           <div class="redes-sociais">
-            <button type="button" class="botao-rede" data-rede="Facebook">
-              Facebook
-            </button>
-            <button type="button" class="botao-rede" data-rede="Instagram">
-              Instagram
-            </button>
-            <button type="button" class="botao-rede" data-rede="WhatsApp">
-              WhatsApp
-            </button>
+            <button type="button" class="botao-rede" data-rede="Facebook">Facebook</button>
+            <button type="button" class="botao-rede" data-rede="Instagram">Instagram</button>
+            <button type="button" class="botao-rede" data-rede="WhatsApp">WhatsApp</button>
           </div>
           <h2 class="titulo-rodape">Pagamentos</h2>
           <p>
-            Multicaixa Express, transferência bancária e pagamento na entrega
-            (informação demonstrativa).
+            Multicaixa Express, transferência bancária e pagamento na entrega (informação
+            demonstrativa).
           </p>
         </div>
       </div>
@@ -964,11 +900,7 @@
     </footer>
 
     <!-- Janela: detalhes do produto -->
-    <dialog
-      id="janela-detalhes"
-      class="janela-detalhes"
-      aria-labelledby="titulo-detalhes"
-    >
+    <dialog id="janela-detalhes" class="janela-detalhes" aria-labelledby="titulo-detalhes">
       <button
         type="button"
         class="botao-icone botao-fechar"
@@ -981,23 +913,12 @@
     </dialog>
 
     <!-- Janela: carrinho de compras -->
-    <dialog
-      id="carrinho-compras"
-      class="carrinho-compras"
-      aria-labelledby="titulo-carrinho"
-    >
+    <dialog id="carrinho-compras" class="carrinho-compras" aria-labelledby="titulo-carrinho">
       <div class="estrutura-carrinho">
         <div class="topo-carrinho">
           <h2 id="titulo-carrinho">O seu carrinho</h2>
-          <button
-            type="button"
-            class="botao-icone"
-            data-fechar
-            aria-label="Fechar carrinho"
-          >
-            <svg class="icone" aria-hidden="true">
-              <use href="#icone-fechar" />
-            </svg>
+          <button type="button" class="botao-icone" data-fechar aria-label="Fechar carrinho">
+            <svg class="icone" aria-hidden="true"><use href="#icone-fechar" /></svg>
           </button>
         </div>
         <div class="corpo-carrinho">
@@ -1015,10 +936,7 @@
             <span>Total da compra</span>
             <strong id="total-compra"></strong>
           </p>
-          <a
-            class="botao botao-principal botao-finalizar"
-            href="finalizar.html"
-          >
+          <a class="botao botao-principal botao-finalizar" href="finalizar.html">
             Finalizar compra
           </a>
         </div>
@@ -1026,25 +944,14 @@
     </dialog>
 
     <!-- Janela: perfil do utilizador -->
-    <dialog
-      id="janela-utilizador"
-      class="janela-utilizador"
-      aria-labelledby="titulo-utilizador"
-    >
-      <button
-        type="button"
-        class="botao-icone botao-fechar"
-        data-fechar
-        aria-label="Fechar perfil"
-      >
+    <dialog id="janela-utilizador" class="janela-utilizador" aria-labelledby="titulo-utilizador">
+      <button type="button" class="botao-icone botao-fechar" data-fechar aria-label="Fechar perfil">
         <svg class="icone" aria-hidden="true"><use href="#icone-fechar" /></svg>
       </button>
       <form id="formulario-utilizador" class="formulario-utilizador">
         <h2 id="titulo-utilizador">O seu perfil</h2>
         <p id="saudacao-utilizador"></p>
-        <label for="campo-nome-utilizador"
-          >Nome (guardado apenas neste navegador)</label
-        >
+        <label for="campo-nome-utilizador">Nome (guardado apenas neste navegador)</label>
         <input
           type="text"
           id="campo-nome-utilizador"
@@ -1052,18 +959,11 @@
           maxlength="40"
           autocomplete="given-name"
         />
-        <button type="submit" class="botao botao-principal">
-          Guardar nome
-        </button>
+        <button type="submit" class="botao botao-principal">Guardar nome</button>
       </form>
     </dialog>
 
     <!-- Mensagens de feedback -->
-    <div
-      id="area-notificacoes"
-      class="area-notificacoes"
-      role="status"
-      aria-live="polite"
-    ></div>
+    <div id="area-notificacoes" class="area-notificacoes" role="status" aria-live="polite"></div>
   </body>
 </html>

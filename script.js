@@ -3,10 +3,28 @@
 
   /* ===== Configuração da loja (preencha com os dados reais) ===== */
   // Número do WhatsApp com indicativo, só algarismos. Vazio: o cliente escolhe o contacto.
-  const WHATSAPP_LOJA = "941888069";
-  // Fotografias autênticas dos produtos: id do produto -> caminho do ficheiro.
-  // Exemplo: 1: "imagens/fotos/portatil-aurora-14.jpg"
-  const FOTOS = {};
+  const WHATSAPP_LOJA = "941 888 069";
+  // Imagem de cada produto: id do produto -> caminho do ficheiro.
+  // Para trocar uma imagem, mude o caminho aqui e nos cartões do HTML.
+  const FOTOS = {
+    1: "imagens/produtos/portatil-aurora-14.png",
+    2: "imagens/produtos/portatil-vertice-pro-15.png",
+    3: "imagens/produtos/torre-kuma-office.png",
+    4: "imagens/produtos/torre-kuma-gamer.png",
+    5: "imagens/produtos/monitor-lumina-24.png",
+    6: "imagens/produtos/monitor-lumina-27-qhd.png",
+    7: "imagens/produtos/smartphone-iphone-x.png",
+    8: "imagens/produtos/smartphone-xiaomi-redmi.png",
+    9: "imagens/produtos/smartphone-xiaomi-18-pro-max.png",
+    10: "imagens/produtos/smartphone-samsung-galaxy-s25.png",
+    11: "imagens/produtos/auscultadores-eco-anc.png",
+    12: "imagens/produtos/teclado-mecanico-tecla-k7.png",
+    13: "imagens/produtos/rato-sem-fios-deslize-m2.png",
+    14: "imagens/produtos/carregador-rapido-volt-65-w.png",
+    15: "imagens/produtos/cabo-usb-c-trancado-2-m.png",
+    16: "imagens/produtos/cabo-hdmi-2-1-1-5-m.png",
+    17: "imagens/produtos/coluna-bluetooth-onda-mini.png",
+  };
 
   // Caminho da ilustração de cada tipo de produto (pasta "imagens").
   const criarImagem = (tipo) =>
@@ -90,46 +108,46 @@
     ],
     [
       7,
-      "Iphone X",
+      "Smartphone iPhone X",
       "Telemóveis",
       "Smartphones",
       185000,
       165000,
       15,
-      "Ecrã AMOLED de 6,5 polegadas, 128 GB, câmara de 50 MP e bateria de 5000 mAh.",
+      "Ecrã OLED de 5,8 polegadas, 64 GB, câmara dupla de 12 MP e Face ID.",
       true,
     ],
     [
       8,
-      "Xiaomi Redmi",
+      "Smartphone Xiaomi Redmi",
       "Telemóveis",
       "Smartphones",
       98000,
       null,
       20,
-      "Telemóvel acessível com 64 GB, duas ranhuras SIM e bateria de longa duração.",
+      "Telemóvel acessível da linha Redmi, para o dia-a-dia.",
       false,
     ],
     [
       9,
-      "Xiaomi 18 Pro Max",
+      "Smartphone Xiaomi 18 Pro Max",
       "Telemóveis",
       "Smartphones",
       520000,
       null,
       5,
-      "Topo de gama com 256 GB, 12 GB de RAM, 5G e câmara tripla.",
+      "Ecrã OLED de 6,9 polegadas, câmara tripla Leica com sensor de 200 MP e bateria de 8500 mAh.",
       true,
     ],
     [
       10,
-      "Samsung S25",
+      "Smartphone Samsung Galaxy S25",
       "Telemóveis",
       "Smartphones",
       230000,
       209000,
       7,
-      "Ecrã de 6,7 polegadas, 256 GB e carregamento rápido de 45 W.",
+      "Ecrã AMOLED de 6,2 polegadas, 12 GB de RAM, câmara principal de 50 MP e bateria de 4000 mAh.",
       false,
     ],
     [

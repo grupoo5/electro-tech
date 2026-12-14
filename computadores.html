@@ -15,11 +15,7 @@
   </head>
   <body data-categoria="Computadores">
     <!-- Ícones reutilizáveis -->
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="oculto-visualmente"
-      aria-hidden="true"
-    >
+    <svg xmlns="http://www.w3.org/2000/svg" class="oculto-visualmente" aria-hidden="true">
       <symbol id="icone-logotipo" viewBox="0 0 32 32">
         <rect width="32" height="32" rx="8" fill="#218088" />
         <path
@@ -29,9 +25,7 @@
           stroke-width="2.5"
         />
       </symbol>
-      <symbol id="icone-menu" viewBox="0 0 24 24">
-        <path d="M4 7h16M4 12h16M4 17h16" />
-      </symbol>
+      <symbol id="icone-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
       <symbol id="icone-pesquisa" viewBox="0 0 24 24">
         <circle cx="11" cy="11" r="7" />
         <path d="M20 20l-4-4" />
@@ -41,18 +35,14 @@
         <circle cx="9" cy="20" r="1.4" />
         <circle cx="17" cy="20" r="1.4" />
       </symbol>
-      <symbol id="icone-fechar" viewBox="0 0 24 24">
-        <path d="M6 6l12 12M18 6L6 18" />
-      </symbol>
+      <symbol id="icone-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></symbol>
       <symbol id="icone-utilizador" viewBox="0 0 24 24">
         <circle cx="12" cy="8" r="4" />
         <path d="M4 21c1-5 15-5 16 0" />
       </symbol>
     </svg>
 
-    <a class="ligacao-saltar" href="#conteudo-principal"
-      >Saltar para o conteúdo</a
-    >
+    <a class="ligacao-saltar" href="#conteudo-principal">Saltar para o conteúdo</a>
 
     <!-- Cabeçalho e navegação -->
     <header class="cabecalho">
@@ -69,22 +59,14 @@
         </button>
 
         <a class="logotipo" href="index.html">
-          <svg class="imagem-logotipo" aria-hidden="true">
-            <use href="#icone-logotipo" />
-          </svg>
+          <svg class="imagem-logotipo" aria-hidden="true"><use href="#icone-logotipo" /></svg>
           <span class="nome-loja">ElectroTech</span>
         </a>
 
-        <nav
-          id="menu-navegacao"
-          class="menu-navegacao"
-          aria-label="Navegação principal"
-        >
+        <nav id="menu-navegacao" class="menu-navegacao" aria-label="Navegação principal">
           <a class="ligacao-menu" href="index.html">Início</a>
           <a class="ligacao-menu" href="catalogo.html">Catálogo</a>
-          <a class="ligacao-menu" href="computadores.html" aria-current="page"
-            >Computadores</a
-          >
+          <a class="ligacao-menu" href="computadores.html" aria-current="page">Computadores</a>
           <a class="ligacao-menu" href="telemoveis.html">Telemóveis</a>
           <a class="ligacao-menu" href="acessorios.html">Acessórios</a>
         </nav>
@@ -107,9 +89,7 @@
             autocomplete="off"
           />
           <button type="submit" class="botao-pesquisa" aria-label="Pesquisar">
-            <svg class="icone" aria-hidden="true">
-              <use href="#icone-pesquisa" />
-            </svg>
+            <svg class="icone" aria-hidden="true"><use href="#icone-pesquisa" /></svg>
           </button>
         </form>
 
@@ -120,9 +100,7 @@
           aria-haspopup="dialog"
           aria-label="Perfil do utilizador"
         >
-          <svg class="icone" aria-hidden="true">
-            <use href="#icone-utilizador" />
-          </svg>
+          <svg class="icone" aria-hidden="true"><use href="#icone-utilizador" /></svg>
         </button>
 
         <button
@@ -131,9 +109,7 @@
           class="botao-icone botao-carrinho"
           aria-haspopup="dialog"
         >
-          <svg class="icone" aria-hidden="true">
-            <use href="#icone-carrinho" />
-          </svg>
+          <svg class="icone" aria-hidden="true"><use href="#icone-carrinho" /></svg>
           <span class="oculto-visualmente">Abrir carrinho, artigos:</span>
           <span id="contador-carrinho" class="contador-carrinho">0</span>
         </button>
@@ -163,9 +139,7 @@
               <optgroup label="Computadores">
                 <option value="cat:Computadores">Computadores (todos)</option>
                 <option value="tipo:Portáteis">Portáteis</option>
-                <option value="tipo:Computadores de secretária">
-                  Computadores de secretária
-                </option>
+                <option value="tipo:Computadores de secretária">Computadores de secretária</option>
                 <option value="tipo:Monitores">Monitores</option>
               </optgroup>
             </select>
@@ -194,26 +168,20 @@
               placeholder="Sem limite"
             />
           </div>
-          <button type="reset" class="botao botao-contorno">
-            Limpar filtros
-          </button>
+          <button type="reset" class="botao botao-contorno">Limpar filtros</button>
         </form>
 
         <!-- Resultados -->
         <p id="erro-filtros" class="erro-filtros" role="alert" hidden>
           O preço mínimo não pode ser superior ao preço máximo.
         </p>
-        <p
-          id="contagem-resultados"
-          class="contagem-resultados"
-          aria-live="polite"
-        ></p>
+        <p id="contagem-resultados" class="contagem-resultados" aria-live="polite"></p>
         <div id="lista-produtos" class="lista-produtos lista-catalogo">
           <article class="cartao-produto" data-id="1">
             <img
               class="imagem-produto"
-              src="img-potatil/portatil1.jpg"
-              alt="Ilustração de Portátil Aurora 14"
+              src="imagens/produtos/portatil-aurora-14.png"
+              alt="Portátil Aurora 14"
               loading="lazy"
               width="400"
               height="300"
@@ -253,8 +221,8 @@
           <article class="cartao-produto" data-id="2">
             <img
               class="imagem-produto"
-              src="img-potatil/portatilp.jpg"
-              alt="Ilustração de Portátil Vértice Pro 15"
+              src="imagens/produtos/portatil-vertice-pro-15.png"
+              alt="Portátil Vértice Pro 15"
               loading="lazy"
               width="400"
               height="300"
@@ -263,9 +231,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Computadores · Portáteis</p>
               <h3 class="nome-produto">Portátil Vértice Pro 15</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">720&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">720&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 4 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -290,21 +256,17 @@
           <article class="cartao-produto" data-id="3">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/c.mesa.jpg"
-              alt="Ilustração de Torre Kuma Office"
+              src="imagens/produtos/torre-kuma-office.png"
+              alt="Torre Kuma Office"
               loading="lazy"
               width="400"
               height="300"
             />
 
             <div class="informacao-produto">
-              <p class="categoria-produto">
-                Computadores · Computadores de secretária
-              </p>
+              <p class="categoria-produto">Computadores · Computadores de secretária</p>
               <h3 class="nome-produto">Torre Kuma Office</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">390&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">390&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock">Em stock: 6 unidades</p>
               <div class="accoes-produto">
                 <button
@@ -329,17 +291,15 @@
           <article class="cartao-produto" data-id="4">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/c.mesa2.jpg"
-              alt="Ilustração de Torre Kuma Gamer"
+              src="imagens/produtos/torre-kuma-gamer.png"
+              alt="Torre Kuma Gamer"
               loading="lazy"
               width="400"
               height="300"
             />
             <span class="etiqueta-promocao">Promoção -7%</span>
             <div class="informacao-produto">
-              <p class="categoria-produto">
-                Computadores · Computadores de secretária
-              </p>
+              <p class="categoria-produto">Computadores · Computadores de secretária</p>
               <h3 class="nome-produto">Torre Kuma Gamer</h3>
               <p class="bloco-preco">
                 <span class="preco-produto">815&nbsp;000&nbsp;Kz</span>
@@ -372,8 +332,8 @@
           <article class="cartao-produto" data-id="5">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/monitor.jpg"
-              alt="Ilustração de Monitor Lumina 24"
+              src="imagens/produtos/monitor-lumina-24.png"
+              alt="Monitor Lumina 24"
               loading="lazy"
               width="400"
               height="300"
@@ -413,8 +373,8 @@
           <article class="cartao-produto" data-id="6">
             <img
               class="imagem-produto"
-              src="img-pcmesa-monitores/monitor2.jpg"
-              alt="Ilustração de Monitor Lumina 27 QHD"
+              src="imagens/produtos/monitor-lumina-27-qhd.png"
+              alt="Monitor Lumina 27 QHD"
               loading="lazy"
               width="400"
               height="300"
@@ -423,9 +383,7 @@
             <div class="informacao-produto">
               <p class="categoria-produto">Computadores · Monitores</p>
               <h3 class="nome-produto">Monitor Lumina 27 QHD</h3>
-              <p class="bloco-preco">
-                <span class="preco-produto">245&nbsp;000&nbsp;Kz</span>
-              </p>
+              <p class="bloco-preco"><span class="preco-produto">245&nbsp;000&nbsp;Kz</span></p>
               <p class="estado-stock sem-stock">Esgotado</p>
               <div class="accoes-produto">
                 <button
@@ -450,9 +408,7 @@
         </div>
         <p id="mensagem-sem-resultados" class="mensagem-vazia" hidden>
           Nenhum produto encontrado. Experimente outro nome ou limpe os filtros.
-          <a href="catalogo.html" id="ligacao-todo-catalogo" hidden
-            >Procurar em todo o catálogo</a
-          >
+          <a href="catalogo.html" id="ligacao-todo-catalogo" hidden>Procurar em todo o catálogo</a>
         </p>
       </section>
     </main>
@@ -462,9 +418,7 @@
       <div class="contentor grelha-rodape">
         <div>
           <p class="logotipo logotipo-rodape">
-            <svg class="imagem-logotipo" aria-hidden="true">
-              <use href="#icone-logotipo" />
-            </svg>
+            <svg class="imagem-logotipo" aria-hidden="true"><use href="#icone-logotipo" /></svg>
             <span class="nome-loja">ElectroTech</span>
           </p>
           <p>Loja de demonstração de dispositivos electrónicos.</p>
@@ -492,20 +446,14 @@
         <div>
           <h2 class="titulo-rodape">Redes sociais</h2>
           <div class="redes-sociais">
-            <button type="button" class="botao-rede" data-rede="Facebook">
-              Facebook
-            </button>
-            <button type="button" class="botao-rede" data-rede="Instagram">
-              Instagram
-            </button>
-            <button type="button" class="botao-rede" data-rede="WhatsApp">
-              WhatsApp
-            </button>
+            <button type="button" class="botao-rede" data-rede="Facebook">Facebook</button>
+            <button type="button" class="botao-rede" data-rede="Instagram">Instagram</button>
+            <button type="button" class="botao-rede" data-rede="WhatsApp">WhatsApp</button>
           </div>
           <h2 class="titulo-rodape">Pagamentos</h2>
           <p>
-            Multicaixa Express, transferência bancária e pagamento na entrega
-            (informação demonstrativa).
+            Multicaixa Express, transferência bancária e pagamento na entrega (informação
+            demonstrativa).
           </p>
         </div>
       </div>
@@ -517,11 +465,7 @@
     </footer>
 
     <!-- Janela: detalhes do produto -->
-    <dialog
-      id="janela-detalhes"
-      class="janela-detalhes"
-      aria-labelledby="titulo-detalhes"
-    >
+    <dialog id="janela-detalhes" class="janela-detalhes" aria-labelledby="titulo-detalhes">
       <button
         type="button"
         class="botao-icone botao-fechar"
@@ -534,23 +478,12 @@
     </dialog>
 
     <!-- Janela: carrinho de compras -->
-    <dialog
-      id="carrinho-compras"
-      class="carrinho-compras"
-      aria-labelledby="titulo-carrinho"
-    >
+    <dialog id="carrinho-compras" class="carrinho-compras" aria-labelledby="titulo-carrinho">
       <div class="estrutura-carrinho">
         <div class="topo-carrinho">
           <h2 id="titulo-carrinho">O seu carrinho</h2>
-          <button
-            type="button"
-            class="botao-icone"
-            data-fechar
-            aria-label="Fechar carrinho"
-          >
-            <svg class="icone" aria-hidden="true">
-              <use href="#icone-fechar" />
-            </svg>
+          <button type="button" class="botao-icone" data-fechar aria-label="Fechar carrinho">
+            <svg class="icone" aria-hidden="true"><use href="#icone-fechar" /></svg>
           </button>
         </div>
         <div class="corpo-carrinho">
@@ -568,10 +501,7 @@
             <span>Total da compra</span>
             <strong id="total-compra"></strong>
           </p>
-          <a
-            class="botao botao-principal botao-finalizar"
-            href="finalizar.html"
-          >
+          <a class="botao botao-principal botao-finalizar" href="finalizar.html">
             Finalizar compra
           </a>
         </div>
@@ -579,25 +509,14 @@
     </dialog>
 
     <!-- Janela: perfil do utilizador -->
-    <dialog
-      id="janela-utilizador"
-      class="janela-utilizador"
-      aria-labelledby="titulo-utilizador"
-    >
-      <button
-        type="button"
-        class="botao-icone botao-fechar"
-        data-fechar
-        aria-label="Fechar perfil"
-      >
+    <dialog id="janela-utilizador" class="janela-utilizador" aria-labelledby="titulo-utilizador">
+      <button type="button" class="botao-icone botao-fechar" data-fechar aria-label="Fechar perfil">
         <svg class="icone" aria-hidden="true"><use href="#icone-fechar" /></svg>
       </button>
       <form id="formulario-utilizador" class="formulario-utilizador">
         <h2 id="titulo-utilizador">O seu perfil</h2>
         <p id="saudacao-utilizador"></p>
-        <label for="campo-nome-utilizador"
-          >Nome (guardado apenas neste navegador)</label
-        >
+        <label for="campo-nome-utilizador">Nome (guardado apenas neste navegador)</label>
         <input
           type="text"
           id="campo-nome-utilizador"
@@ -605,18 +524,11 @@
           maxlength="40"
           autocomplete="given-name"
         />
-        <button type="submit" class="botao botao-principal">
-          Guardar nome
-        </button>
+        <button type="submit" class="botao botao-principal">Guardar nome</button>
       </form>
     </dialog>
 
     <!-- Mensagens de feedback -->
-    <div
-      id="area-notificacoes"
-      class="area-notificacoes"
-      role="status"
-      aria-live="polite"
-    ></div>
+    <div id="area-notificacoes" class="area-notificacoes" role="status" aria-live="polite"></div>
   </body>
 </html>
